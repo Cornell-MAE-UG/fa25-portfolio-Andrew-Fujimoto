@@ -1,15 +1,14 @@
 ---
 layout: project
-title: Torque Wrench Design Project
-description: Engineering design challenge
-technologies: [Solidworks, ANSYS, MATLAB]
-image: "assets/images/ANSYS_Rendering.png"
+title: Turbine Blade Analysis
+description: Engineering design project
+technologies: [ANSYS, MATLAB]
 ---
 
-<p> As part of the curriculum of MAE 3270, mechanics of engineering materials, I worked with a partner to design, model, and test a torque wrench. The process started by writing MATLAB code to test different designs against the factor of safety criteria. After suitable dimensions were found, we used ANSYS to do finite element analysis on a CAD model of our design. Find a full writeup of the project below! </p> 
+<p> As part of the curriculum of MAE 4272, fluids and heat transfer lab, I worked with a small group to design, model, and test a wind turbine blade design. The process started with a series of labs to test existing designs on various criteria, such as power extraction and structural stresses. My main contribution to the team was structural analysis. I modified a MATLAB script used for an earlier lab to compute factors of safety in different stress regimes. Then I took the design my teammates made in CAD, which was optimized for performance under certain conditions, and ran it through the script to ensure that our design would not break during testing. Finally, I went beyond the minimum requirements and used ANSYS modal to analyze the vibrational characterstics of our blade to ensure that our design would not operate near a resonant frequency. You can find the full writeup of our project below! </p> 
 
 
-<a href="{{ '/assets/ANSYS_Project.pdf' | relative_url }}" target="_blank">
+<a href="{{ '/assets/4272_final_report.pdf' | relative_url }}" target="_blank">
   Download PDF here!
 </a>
 
